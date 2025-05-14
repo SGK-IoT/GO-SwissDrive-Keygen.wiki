@@ -1,5 +1,3 @@
----
-
 ## 📦 Download
 
 Das Servicetool kann hier heruntergeladen werden:  
