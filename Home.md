@@ -33,16 +33,6 @@ Ersetzen Sie `"BENUTZERNAME"` durch Ihren Windows-Benutzernamen.
 
 ---
 
-## 🆘 Fehlerbehebung
-
-| Problem                        | Lösung                                                      |
-|-------------------------------|-------------------------------------------------------------|
-| Lizenzschlüssel wird nicht erkannt | Pfad und Dateiname prüfen (`licence.txt`) |
-| Ungültige E-Mail-Adresse       | E-Mail korrekt eingeben                                    |
-| Features funktionieren nicht   | Softwareversion prüfen (>4.1.3 ignoriert Features)         |
-
----
-
 ## 📂 AppData-Ordner finden
 
 Der `AppData`-Ordner ist oft versteckt.  
@@ -52,5 +42,15 @@ Der `AppData`-Ordner ist oft versteckt.
 2. Geben Sie `%APPDATA%` ein und bestätigen Sie mit Enter
 3. Navigieren Sie zu `GO SwissDrive GmbH\Servicetool_4\`
 4. Ordner nicht vorhanden? Manuell erstellen.
+
+---
+
+## 🆘 Fehlerbehebung
+
+| Problem                        | Lösung                                                      |
+|-------------------------------|-------------------------------------------------------------|
+| Lizenzschlüssel wird nicht erkannt | Pfad und Dateiname prüfen (`licence.txt`) |
+| Ungültige E-Mail-Adresse       | E-Mail korrekt eingeben                                    |
+| Features funktionieren nicht   | Softwareversion prüfen (>4.1.3 ignoriert Features)         |
 
 ---
