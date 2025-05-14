@@ -1,7 +1,14 @@
 ---
 
 ## 🔍 Detaillierte Anleitung
+---
 
+## 📦 Download
+
+Das Servicetool kann hier heruntergeladen werden:  
+[Download GO SwissDrive Servicetool v4.1.3](https://www.kinetics-online.co.uk/test/wp-content/uploads/2023/03/goswissdrive_servicetool_v4.1.3_installer.exe_.zip)
+
+---
 ### ✉️ E-Mail-Adresse eingeben
 Die E-Mail muss gültig sein.  
 Sie wird in der Lizenzdatei gespeichert.
@@ -44,13 +51,6 @@ Der `AppData`-Ordner ist oft versteckt.
 2. Geben Sie `%APPDATA%` ein und bestätigen Sie mit Enter
 3. Navigieren Sie zu `GO SwissDrive GmbH\Servicetool_4\`
 4. Ordner nicht vorhanden? Manuell erstellen.
-
----
-
-## 📦 Download
-
-Das Servicetool kann hier heruntergeladen werden:  
-[Download GO SwissDrive Servicetool v4.1.3](https://www.kinetics-online.co.uk/test/wp-content/uploads/2023/03/goswissdrive_servicetool_v4.1.3_installer.exe_.zip)
 
 ---
 
