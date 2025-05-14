@@ -47,6 +47,13 @@ Der `AppData`-Ordner ist oft versteckt.
 
 ---
 
+## 📦 Download
+
+Das Servicetool kann hier heruntergeladen werden:  
+[Download GO SwissDrive Servicetool v4.1.3](https://www.kinetics-online.co.uk/test/wp-content/uploads/2023/03/goswissdrive_servicetool_v4.1.3_installer.exe_.zip)
+
+---
+
 ## 🆘 Fehlerbehebung
 
 | Problem                        | Lösung                                                      |
