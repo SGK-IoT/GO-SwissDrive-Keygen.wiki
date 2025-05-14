@@ -1,8 +1,5 @@
 ---
 
-## 🔍 Detaillierte Anleitung
----
-
 ## 📦 Download
 
 Das Servicetool kann hier heruntergeladen werden:  
