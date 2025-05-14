@@ -22,6 +22,8 @@ Sie wird in der Lizenzdatei gespeichert.
 Diese Features sind nur für ältere Software-Versionen relevant.  
 Ab Version 4.1.3 werden sie ignoriert.
 
+---
+
 ### 💾 Speichern der Lizenzdatei
 Für die Developer-Lizenz die licence.txt in folgendes Verzeichnis kopieren: C:\Users\\"BENUTZERNAME"\AppData\Roaming\GO SwissDrive GmbH\Servicetool_4\
 Ersetzen Sie `"BENUTZERNAME"` durch Ihren Windows-Benutzernamen.
