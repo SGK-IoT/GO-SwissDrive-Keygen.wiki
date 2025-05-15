@@ -32,7 +32,7 @@ Ersetzen Sie `"BENUTZERNAME"` durch Ihren Windows-Benutzernamen.
 
 ### 🛠️ Installation
 1. E-Mail und Lizenz im Servicetool eingeben und bestätigen.
-2. Nur Developer Lizenz: Kopieren Sie die Datei in passende Verzeichnis (siehe oben)
+2. Nur Developer Lizenz: Kopieren Sie die Datei in das passende Verzeichnis (siehe oben)
 3. Starten Sie die GO SwissDrive Software neu
 
 ---
