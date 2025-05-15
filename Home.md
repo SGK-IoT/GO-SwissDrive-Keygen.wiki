@@ -54,6 +54,6 @@ Der `AppData`-Ordner ist oft versteckt.
 |-------------------------------|-------------------------------------------------------------|
 | Lizenzschlüssel wird nicht erkannt | Pfad und Dateiname prüfen (`licence.txt`) |
 | Ungültige E-Mail-Adresse       | E-Mail korrekt eingeben                                    |
-| Features funktionieren nicht   | Softwareversion prüfen (>4.1.3 ignoriert Features)         |
+| Features funktionieren nicht   | Softwareversion prüfen (<4.1.3 Zusatz-Features)         |
 
 ---
