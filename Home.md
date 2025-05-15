@@ -45,7 +45,6 @@ Der `AppData`-Ordner ist oft versteckt.
 1. Drücken Sie `Windows` + `R`
 2. Geben Sie `%APPDATA%` ein und bestätigen Sie mit Enter
 3. Navigieren Sie zu `GO SwissDrive GmbH\Servicetool_4\`
-4. Ordner nicht vorhanden? Manuell erstellen.
 
 ---
 
